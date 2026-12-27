@@ -41,8 +41,8 @@
 개인 Mac에 기록된 코딩 도구 사용량입니다. 집에서 Codex로 개인 프로젝트를 만들며, 과거 Antigravity 활동도 함께 표시합니다. Claude 웹 대화 사용량은 이 그래프에 포함되지 않습니다.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/ai-usage-dark.svg?v=99c644d9a951" />
-  <img src="assets/ai-usage-light.svg?v=f531249820b1" alt="Codex와 Antigravity 일별 토큰 활동 그래프" width="690" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ai-usage-dark.svg?v=c75aa693db38" />
+  <img src="assets/ai-usage-light.svg?v=5a7525751d4f" alt="Codex와 Antigravity 일별 토큰 활동 그래프" width="690" />
 </picture>
 
 <sub>개인 Mac의 로컬 사용 기록 · 캐시 토큰 포함</sub>
@@ -53,15 +53,15 @@
 **Codex**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/ai-usage-codex-dark.svg?v=bcb4312ba8f2" />
-  <img src="assets/ai-usage-codex-light.svg?v=ef2c2bfad912" alt="Codex 일별 토큰 활동" width="690" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ai-usage-codex-dark.svg?v=ad30288da23a" />
+  <img src="assets/ai-usage-codex-light.svg?v=bac084a23371" alt="Codex 일별 토큰 활동" width="690" />
 </picture>
 
 **Antigravity IDE (이전 사용 기록)**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/ai-usage-antigravity-dark.svg?v=56506c4d8ea0" />
-  <img src="assets/ai-usage-antigravity-light.svg?v=26bd8d9c46bb" alt="Antigravity 일별 토큰 활동" width="690" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ai-usage-antigravity-dark.svg?v=7eabf0dcf687" />
+  <img src="assets/ai-usage-antigravity-light.svg?v=a9c9fdc00601" alt="Antigravity 일별 토큰 활동" width="690" />
 </picture>
 
 </details>
